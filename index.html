@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Invoice Management System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="modal-div" id="infoModal">
+      <div class="modal-content-div">
+        <p id="modalMessage">Information message here.</p>
+        <button class="modal-close-button" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+
+    <div class="page-container-div">
+      <div class="top-header-div">
+        <h1>📄 Invoice Management Dashboard</h1>
+        <p style="font-size: 0.9em; margin-top: 5px">
+          Track your finances easily
+        </p>
+      </div>
+
+      <div class="main-content-layout-div">
+        <div class="sidebar-menu-div">
+          <div
+            class="menu-item-div"
+            onclick="showModal('Viewing Dashboard overview.')"
+          >
+            <a href="#">📊 Dashboard</a>
+          </div>
+          <div
+            class="menu-item-div"
+            onclick="showModal('Viewing all invoices.')"
+          >
+            <a href="#">🧾 All Invoices</a>
+          </div>
+          <div
+            class="menu-item-div"
+            onclick="showModal('Viewing client list.')"
+          >
+            <a href="#">👤 Clients</a>
+          </div>
+          <div class="menu-item-div" onclick="showModal('Viewing reports.')">
+            <a href="#">📈 Reports</a>
+          </div>
+          <div
+            class="menu-item-div"
+            onclick="showModal('Settings page not built yet.')"
+          >
+            <a href="#">⚙️ Settings</a>
+          </div>
+        </div>
+
+        <div class="dashboard-main-area-div">
+          <div class="dashboard-title-div">
+            <h2>Invoice Summary</h2>
+          </div>
+
+          <div class="invoice-summary-grid-div">
+            <div class="summary-card-div total-invoices-card">
+              <h3>Total Invoices</h3>
+              <div class="big-number-div">58</div>
+            </div>
+
+            <div class="summary-card-div pending-card">
+              <h3>Amount Pending</h3>
+              <div class="big-number-div">$$14,500</div>
+            </div>
+
+            <div class="summary-card-div paid-card">
+              <h3>Invoices Paid</h3>
+              <div class="big-number-div">45</div>
+            </div>
+          </div>
+
+          <div class="recent-invoices-list-div">
+            <h3>Recent Activity</h3>
+
+            <div class="list-header-row-div">
+              <div class="list-cell-div">Invoice ID</div>
+              <div class="list-cell-div">Client Name</div>
+              <div class="list-cell-div">Amount</div>
+              <div class="list-cell-div">Due Date</div>
+              <div class="list-cell-div">Status</div>
+            </div>
+
+            <div
+              class="list-data-row-div"
+              onclick="showModal('Viewing Invoice #2024-0058 details.')"
+            >
+              <div class="list-cell-div" data-label="ID">#2025-0058</div>
+              <div class="list-cell-div" data-label="Client">
+                Tech Solutions Inc.
+              </div>
+              <div class="list-cell-div" data-label="Amount">$$5,200.00</div>
+              <div class="list-cell-div" data-label="Due Date">11/30/2025</div>
+              <div class="list-cell-div" data-label="Status">
+                <div class="status-tag-div status-pending">Pending</div>
+              </div>
+            </div>
+
+            <div
+              class="list-data-row-div"
+              onclick="showModal('Viewing Invoice #2025-0057 details.')"
+            >
+              <div class="list-cell-div" data-label="ID">#2025-0057</div>
+              <div class="list-cell-div" data-label="Client">
+                Global Marketing Co.
+              </div>
+              <div class="list-cell-div" data-label="Amount">$$1,500.00</div>
+              <div class="list-cell-div" data-label="Due Date">11/20/2025</div>
+              <div class="list-cell-div" data-label="Status">
+                <div class="status-tag-div status-overdue">Overdue</div>
+              </div>
+            </div>
+
+            <div
+              class="list-data-row-div"
+              onclick="showModal('Viewing Invoice #2024-0056 details.')"
+            >
+              <div class="list-cell-div" data-label="ID">#2025-0056</div>
+              <div class="list-cell-div" data-label="Client">
+                Global Studio XYZ
+              </div>
+              <div class="list-cell-div" data-label="Amount">$$850.50</div>
+              <div class="list-cell-div" data-label="Due Date">11/15/2025</div>
+              <div class="list-cell-div" data-label="Status">
+                <div class="status-tag-div status-paid">Paid</div>
+              </div>
+            </div>
+
+            <div
+              class="list-data-row-div"
+              onclick="showModal('Viewing Invoice #2024-0055 details.')"
+            >
+              <div class="list-cell-div" data-label="ID">#2025-0055</div>
+              <div class="list-cell-div" data-label="Client">
+                Local Services Group
+              </div>
+              <div class="list-cell-div" data-label="Amount">$$2,100.00</div>
+              <div class="list-cell-div" data-label="Due Date">11/01/2025</div>
+              <div class="list-cell-div" data-label="Status">
+                <div class="status-tag-div status-paid">Paid</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-footer-div">
+        <p>Invoice Manager &copy; 2025. All Rights Reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
